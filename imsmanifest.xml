@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<manifest identifier="00" version="1" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location>
+  </metadata>
+  <organizations default="editor.exportDialog.defaults.authorName">
+    <organization identifier="editor.exportDialog.defaults.authorName">
+      <title>Cybersecurity Course 1st Module: Test</title>
+      <item identifier="item_00" identifierref="resource_00">
+        <title>Cybersecurity Course 1st Module: Test</title>
+        <adlcp:masteryscore>0</adlcp:masteryscore>
+        <metadata>
+          <schema>ADL SCORM</schema>
+          <schemaversion>1.2</schemaversion>
+          <adlcp:location>metadata.xml</adlcp:location>
+        </metadata>
+      </item>
+      <metadata>
+        <schema>ADL SCORM</schema>
+        <schemaversion>1.2</schemaversion>
+        <adlcp:location>metadata.xml</adlcp:location>
+      </metadata>
+    </organization>
+  </organizations>
+  <resources>
+    <metadata>
+      <schema>ADL SCORM</schema>
+      <schemaversion>1.2</schemaversion>
+      <adlcp:location>metadata.xml</adlcp:location>
+    </metadata>
+    <resource identifier="resource_00" type="webcontent" href="index.html" adlcp:scormtype="sco">
+      <metadata>
+        <schema>ADL SCORM</schema>
+        <schemaversion>1.2</schemaversion>
+        <adlcp:location>metadata.xml</adlcp:location>
+      </metadata>
+      <file href="SCORM_API_wrapper.js"/>
+      <file href="editor-media/images/upload_15af255a498f7226934e8aa8757c8132-Fc8Ewn5w.png"/>
+      <file href="editor-media/images/upload_32bf25fc1afae2bcad3569b0076129ba-ygbLasWs.png"/>
+      <file href="editor-media/images/upload_3c90d8c2407dacebed132dd983a558a0-06f7egyM.png"/>
+      <file href="editor-media/images/upload_404e1a8e9e53c4726be4a9fb792e79b2-7SxHvwsg.png"/>
+      <file href="editor-media/images/upload_7fada9af191f15fac4d07241bc4351bc-3cNuAiTi.png"/>
+      <file href="editor-media/images/upload_84c451345fe9d07a8855701cfc825ea5-dLbNbKkw.png"/>
+      <file href="h5p-adaptor.js"/>
+      <file href="index.html"/>
+      <file href="videos/video-U7g7G5RU.mp4"/>
+    </resource>
+  </resources>
+</manifest>
